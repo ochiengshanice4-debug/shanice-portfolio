@@ -1,114 +1,165 @@
-<!DOCTYPE html>
-<html>
-    <head>
-        <title>Shanice| Portfolio</title>
-        <link rel="stylesheet" href="style.css">
-    </head>
-    <body>
-        <nav class="navbar">
-            <div class="container">
-                <a href="#" class="logo">Ochieng Shanice</a>
-                
-                <ul class="nav-links">
-                    <li><a href="#home">Home</a></li>
-                    <li><a href="#about">About</a></li>
-                     <li><a href="#skills">Skills</a></li>
-                    <li><a href="#projects">Projects</a></li>
-                    <li><a href="#education">Education</a></li>
-                    <li><a href="#contact">Contact</a></li>
-                </ul>
-            </div>
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#080808">
+    <meta name="description" content="Shanice Ochieng is a statistics student interested in data analysis, programming, and thoughtful software development.">
+    <title>Shanice Ochieng | Statistics &amp; Data</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+        <nav class="container navbar" aria-label="Main navigation">
+            <a class="logo" href="#home" aria-label="Shanice Ochieng, home">SO<span>.</span></a>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
         </nav>
-        <section class="hero">
-            <div class="container">
-                <h1>Hello, I'm Shanice!</h1>
-                </p>Statistics Student | Data Analysis & Web development</p>
-                <p class="intro">
-                    I am a statistics student passionate about using data to understand
-                    real problems and support better decisions.
-                </p>
-                <a href="#projects" class="btn">Explore My Projects</a>
-            </div>
-        </section>
-        <section id="about" class="about">
-            <div class="container">
-                <h2>About Me</h2>
-                <p>
-                    I am a statistics student passionate about data analysis, programming,
-                    web development, and using data to solve real world problems.
-                    I enjoy turning data into meaningful insights that can support better decisions.
-                </p>
-            </div>
-        </section>
-        <section id="skills" class="skills">
-            <div class="container">
-                <h2> My Skills</h2>
+    </header>
 
-                <div class="skills-list">
-                    <span>R Programming</span>
-                    <span>Python and Machine Learning</span>
-                    <span>SQL</span>
-                    <span>Data Analysis</span>
-                    <span>Data Visualization</span>
-                    <span>Web Development</span>
-                    <span>Statistical Analysis</span>
+    <main id="main">
+        <section class="hero" id="home" aria-labelledby="hero-title">
+            <div class="container hero-grid">
+                <div class="hero-copy">
+                    <p class="eyebrow"><span class="status-dot"></span> Statistics student · Kenya</p>
+                    <h1 id="hero-title">Turning data into <span>better decisions.</span></h1>
+                    <p class="role">Statistics, data analysis &amp; software development</p>
+                    <p class="intro">I’m Shanice, a statistics student passionate about using data to understand real problems and support better decisions.</p>
+                    <div class="actions">
+                        <a class="btn" href="#projects">Explore my projects <span aria-hidden="true">↗</span></a>
+                        <a class="text-link" href="#contact">Get in touch <span aria-hidden="true">→</span></a>
+                    </div>
+                </div>
+                <div class="visual-card" aria-label="Illustration of data analysis">
+                    <div class="visual-topline">
+                        <span>DATA / INSIGHTS</span>
+                        <span class="visual-dots" aria-hidden="true">•••</span>
+                    </div>
+                    <div class="chart-heading">
+                        <div>
+                            <p class="chart-label">Patterns worth exploring</p>
+                            <p class="chart-value">From questions to clarity<span>.</span></p>
+                        </div>
+                        <span class="chart-mark" aria-hidden="true">↗</span>
+                    </div>
+                    <svg class="chart" viewBox="0 0 520 210" role="img" aria-labelledby="chart-title chart-desc">
+                        <title id="chart-title">Illustrative data trend</title>
+                        <desc id="chart-desc">A rising line chart representing the process of finding patterns in data.</desc>
+                        <defs>
+                            <linearGradient id="chart-fill" x1="0" x2="0" y1="0" y2="1">
+                                <stop offset="0%" stop-color="#ff7900" stop-opacity=".28"/>
+                                <stop offset="100%" stop-color="#ff7900" stop-opacity="0"/>
+                            </linearGradient>
+                        </defs>
+                        <g class="grid-lines">
+                            <path d="M40 30H500M40 75H500M40 120H500M40 165H500"/>
+                        </g>
+                        <path class="chart-area" d="M40 151 C90 143 97 111 145 121 S207 133 246 93 S311 108 350 77 S410 80 450 46 S478 46 500 25 V180 H40Z"/>
+                        <path class="chart-line" d="M40 151 C90 143 97 111 145 121 S207 133 246 93 S311 108 350 77 S410 80 450 46 S478 46 500 25"/>
+                        <circle class="chart-point" cx="350" cy="77" r="5"/>
+                        <circle class="chart-point" cx="500" cy="25" r="5"/>
+                    </svg>
+                    <div class="chart-footer"><span>OBSERVE</span><span>ANALYZE</span><span>MAKE AN IMPACT</span></div>
                 </div>
             </div>
         </section>
-        <section id="projects" class="projects">
-            <div class="container">
-                <h2>My Projects</h2>
-                <p class="section intro">
-                    Here are some of the projects where I apply statistics, programming, and data analysis to real-world problems.
-                </p>
-                <div class="project-list">
-                    <div class="project-card">
-                        <h3>Loneliness Research Project</h3>
-                        <p>A project exploring loneliness through data collection, text analysis,
-                             and machine learning.
-                            </p>
-                    </div>
-                    <div class="project-card">
-                        <h3>Data analysis Project</h3>
-                        <p>A project using statistical methods to explore data, identify patterns,
-                            and communicate insights.
-                        </p>
-                    </div>
-                    <!-- Add more project items as needed -->
+
+        <section class="section" id="about" aria-labelledby="about-title">
+            <div class="container section-grid">
+                <div class="section-heading">
+                    <p class="eyebrow">01 / A little about me</p>
+                    <h2 id="about-title">Curious by nature.<br><span>Grounded in data.</span></h2>
+                </div>
+                <div class="section-content">
+                    <p class="lead">I’m a statistics student who enjoys finding the story behind the numbers.</p>
+                    <p>I’m passionate about data analysis, programming, and web development. I enjoy turning data into meaningful insights that can help people understand real-world problems and make better-informed decisions.</p>
                 </div>
             </div>
         </section>
-        <section id="education" class="education">
+
+        <section class="section" id="skills" aria-labelledby="skills-title">
             <div class="container">
-                <h2>Education</h2>
-                <p class="education-item">
-                   Bachelor of Science in Statistics and Programming
-                </p>
-                <div class="education-list">
-                    <div class="education-item">
-                        <h3> I am currently pursuing a degree in Statistics, where I have gained a strong foundation in statistical methods, data analysis, and programming.
-                </p>
-                <div class="education-list"></h3>
-                        <p>Jomo Kenyatta University of Agriculture and Technology</p>
-                    </div>
-                    <!-- Add more education items as needed -->
+                <div class="section-heading section-heading-wide">
+                    <p class="eyebrow">02 / What I work with</p>
+                    <h2 id="skills-title">Skills &amp; interests</h2>
                 </div>
-            </div>
-        </section>
-        <section id="contact" class="contact">
-            <div class="container">
-                <h2>Contact Me</h2>
-                <p>If you would like to get in touch, please feel free to reach out via email or connect with me on LinkedIn.</p>
-                <ul class="contact-list">
-                    <li>Email: <a href="mailto:">ochiengshanice4@gmail.com</a></li>
-                    <li>LinkedIn: <a href="https://www.linkedin.com/in/yourprofile" target="_blank">Your Profile</a></li>
+                <ul class="skills-list">
+                    <li>R programming</li>
+                    <li>Python &amp; machine learning</li>
+                    <li>SQL</li>
+                    <li>Data analysis</li>
+                    <li>Data visualization</li>
+                    <li>Web development</li>
+                    <li>Statistical analysis</li>
                 </ul>
             </div>
         </section>
-        <footer class="footer">
+
+        <section class="section" id="projects" aria-labelledby="projects-title">
             <div class="container">
-                <p>&copy; 2026 Shanice Ochieng. All rights reserved.</p>
+                <div class="projects-heading">
+                    <div class="section-heading">
+                        <p class="eyebrow">03 / Selected work</p>
+                        <h2 id="projects-title">Projects in progress</h2>
+                    </div>
+                    <p class="section-intro">A few ways I’m applying statistics, programming, and data analysis to real-world questions.</p>
+                </div>
+                <div class="projects-list">
+                    <article class="project-card">
+                        <span class="project-number">PROJECT 01</span>
+                        <div class="project-icon" aria-hidden="true">〰</div>
+                        <h3>Loneliness research</h3>
+                        <p>Exploring loneliness through data collection, text analysis, and machine learning.</p>
+                        <span class="project-type">Research · Machine learning</span>
+                    </article>
+                    <article class="project-card">
+                        <span class="project-number">PROJECT 02</span>
+                        <div class="project-icon project-icon-alt" aria-hidden="true">▥</div>
+                        <h3>Data analysis</h3>
+                        <p>Using statistical methods to explore data, identify patterns, and communicate insights.</p>
+                        <span class="project-type">Statistics · Data storytelling</span>
+                    </article>
+                </div>
             </div>
-        </footer>
-    </body>
+        </section>
+
+        <section class="section" id="education" aria-labelledby="education-title">
+            <div class="container section-grid">
+                <div class="section-heading">
+                    <p class="eyebrow">04 / Learning</p>
+                    <h2 id="education-title">Education</h2>
+                </div>
+                <article class="education-card">
+                    <span class="education-status"><span class="status-dot"></span> Currently studying</span>
+                    <h3>Bachelor of Science in Statistics and Programming</h3>
+                    <p class="school">Jomo Kenyatta University of Agriculture and Technology</p>
+                    <p>Building a strong foundation in statistical methods, data analysis, and programming.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="contact-section" id="contact" aria-labelledby="contact-title">
+            <div class="container contact-inner">
+                <p class="eyebrow">05 / Say hello</p>
+                <h2 id="contact-title">Have a question<br>or an idea?</h2>
+                <p>I’d love to hear from you. Send me an email and let’s start a conversation.</p>
+                <a class="contact-email" href="mailto:ochiengshanice4@gmail.com">ochiengshanice4@gmail.com <span aria-hidden="true">↗</span></a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <a class="logo" href="#home" aria-label="Back to top">SO<span>.</span></a>
+            <p>© <time datetime="2026">2026</time> Shanice Ochieng. Made with care.</p>
+            <a class="back-to-top" href="#home">Back to top ↑</a>
+        </div>
+    </footer>
+</body>
 </html>
